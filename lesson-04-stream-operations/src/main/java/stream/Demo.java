@@ -103,7 +103,7 @@ public class Demo {
         // reduce, never use
         System.out.println("Reduce: ");
         int sum1 = numbers.stream()
-                .reduce(1, Integer::sum);
+                .reduce(0, Integer::sum);
         System.out.println("Sum of numbers: " + sum1);
 
 
