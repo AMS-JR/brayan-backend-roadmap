@@ -21,10 +21,11 @@ public class Demo {
         var sum = transactions
                         .stream()
                         .filter(isMoreThan100)
-                        .mapToDouble(s -> s.amount())
+                        .mapToDouble(Transaction::amount)
                          .peek(System.out::println)
                         .sum();
         System.out.println("Total amount: " + sum);
+
 
     }
 }
